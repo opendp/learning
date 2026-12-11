@@ -1,0 +1,12 @@
+/* Invert the OpenDP logo in dark mode. */
+.logo__image.only-dark {
+    filter: invert();
+}
+
+/* Light background color, to distinguish from main docs page. */
+header.bd-header, footer.bd-footer {
+    background-color: #FFF8E8 !important;
+}
+html[data-theme="dark"] header.bd-header, html[data-theme="dark"] footer.bd-footer {
+    background-color: #222 !important;
+}
