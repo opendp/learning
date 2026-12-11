@@ -16,7 +16,9 @@ Author: {{resource.author}}
 
 {{resource.link}}
 
-{{resource.badges}}
+{% for badge in resource.badges %}
+* {{badge}}
+{% endfor %}
 
 {% endfor %}
 
