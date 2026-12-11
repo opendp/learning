@@ -1,0 +1,23 @@
+.. -*- mode: rst -*-
+
+{% for title, group in data.items() %}
+
+{{title}}
+-----------------------------------------------------------------------------------------
+
+{% for resource in group %}
+
+{{resource.title}}
+=========================================================================================
+
+Author: {{resource.author}}
+
+{{resource.description}}
+
+{{resource.link}}
+
+{{resource.badges}}
+
+{% endfor %}
+
+{% endfor %}

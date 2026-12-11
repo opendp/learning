@@ -16,7 +16,9 @@ release = "0.1.0"
 # -- General configuration --
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
-extensions = []
+extensions = [
+    'sphinxcontrib.datatemplates',
+]
 templates_path = ["_templates"]
 nitpicky = True
 nbsphinx_allow_errors = False
@@ -39,5 +41,3 @@ html_show_sourcelink = False
 
 # -- Options for Myst-Parser --
 # https://myst-parser.readthedocs.io/en/latest/syntax/optional.html
-
-myst_enable_extensions = ["gfm_autolink"]

@@ -15,4 +15,5 @@ dev = [
     "pre-commit>=4.6.2",
     "pydata-sphinx-theme>=0.21.0",
     "sphinx>=9.1.0",
+    "sphinxcontrib.datatemplates>=0.10.0",
 ]
