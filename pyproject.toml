@@ -1,0 +1,19 @@
+[project]
+name = "opendp-cookbook"
+version = "0.1.0"
+description = "A collection of recipes for the OpenDP library"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib==3.11.0",
+    "opendp[polars]==0.16.0",
+]
+
+[dependency-groups]
+dev = [
+    "linkchecker>=10.6.0",
+    "pre-commit>=4.6.2",
+    "pydata-sphinx-theme>=0.21.0",
+    "sphinx>=9.1.0",
+    "sphinxcontrib.datatemplates>=0.10.0",
+]

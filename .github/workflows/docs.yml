@@ -1,0 +1,55 @@
+on:
+  push:
+    branches:
+      - main
+
+
+jobs:
+
+  docs:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          # Make sure we get all refs
+          fetch-depth: 0
+
+      - name: Setup Pandoc
+        uses: pandoc/actions/setup@v1
+        with:
+          version: 2.19.2
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+        with:
+          # Install a specific version of uv.
+          version: "0.11.24"
+
+      - run: uv sync --dev
+
+      - run: uv run make html
+
+      - name: Push docs to gh-pages branch
+        run: |
+            cp -r build /tmp
+
+            git fetch
+            git config --global user.email "$GITHUB_ACTOR@users.noreply.github.com"
+            git config --global user.name "$GITHUB_ACTOR"
+
+            # Create brand new history each time
+            git checkout --orphan gh-pages
+            git rm -rf --cached . || true
+
+            # Keep .git so this orphaned checkout can still be committed and pushed.
+            find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+            cp -r /tmp/build/html/* .
+            echo "Skip Jekyll and deploy underscore directories verbatim." > .nojekyll
+            echo cookbook.opendp.org > CNAME
+
+            git add --all --force
+            git commit --allow-empty-message --message "$(git log $(git rev-parse origin/main) --oneline --format=%B -n1 | head -n1)"
+            git remote set-url origin "https://$GITHUB_ACTOR:${{ secrets.GITHUB_TOKEN }}@github.com/$GITHUB_REPOSITORY"
+            git push --force origin gh-pages
