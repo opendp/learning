@@ -27,6 +27,8 @@ Blog Series:
   - Somewhat Technical
   - Blog Posts
   link: https://www.nist.gov/itl/applied-cybersecurity/privacy-engineering/collaboration-space/blog-series/differential-privacy
+
+
 Courses:
 - title: CS 860 - Algorithms for Private Data Analysis
   author: Gautam Kamath
@@ -68,6 +70,8 @@ Courses:
   - Technical
   - Course Notes
   link: https://opendp.github.io/cs208/
+
+
 Books & Articles:
 - title: Differential Privacy (The MIT Press Essential Knowledge series)
   author: Simson L. Garfinkel
@@ -119,6 +123,8 @@ Books & Articles:
     research on differential privacy.
   badges:
   - Technical
+
+
 Tutorials:
 - title: Tumult Analytics tutorials
   author: Tumult Labs
