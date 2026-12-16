@@ -32,8 +32,6 @@ jobs:
 
       - run: uv sync --dev
 
-      - run: uv run pre-commit run --all-files
-
       - run: uv run make html
 
       - run: uv run linkchecker -f linkchecker-external.cfg build/html/index.html
