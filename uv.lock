@@ -510,7 +510,7 @@ polars = [
 ]
 
 [[package]]
-name = "opendp-cookbook"
+name = "opendp-learning"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
