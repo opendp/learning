@@ -10,3 +10,19 @@ header.bd-header, footer.bd-footer {
 html[data-theme="dark"] header.bd-header, html[data-theme="dark"] footer.bd-footer {
     background-color: #222 !important;
 }
+
+/* Topic tags a horizontal row of boxes. */
+ul.simple {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+}
+ul.simple > li {
+  margin: 0.5em;
+  font-size: small;
+  padding: 0 0.5em;
+  margin: 0 1em 0 0;
+  border:  1px solid black;
+  display: block;
+  border-radius: 0.5em
+}
