@@ -3,9 +3,10 @@ Why Differential Privacy?:
   author: Simson L. Garfinkel
   description: '"A robust yet accessible introduction to the idea, history, and key
     applications of differential privacy -- the gold standard of algorithmic privacy
-    protection." Free pdf available from MIT Press.'
+    protection." Free PDF available from MIT Press.'
   badges:
   - Non-technical
+  - Book
   link: https://direct.mit.edu/books/book/5935/Differential-Privacy
 - title: Why You Should Never Use Conventional Rounding for Protecting Privacy
   author: Georgetown University Massive Data Institute
@@ -60,6 +61,7 @@ Deploying Differential Privacy:
     data accessible for research.'
   badges:
   - Non-technical
+  - Book
 - title: Differential Privacy Deployments Registry
   author: Group
   link: https://registry.opendp.org/deployments-registry/
@@ -117,6 +119,7 @@ Next Steps Using DP:
   - Technical
   - Somewhat Technical
   - Coding
+  - Book
 
 The Computer Science of DP:
 - title: Programming Differential Privacy
@@ -128,6 +131,8 @@ The Computer Science of DP:
   badges:
   - Somewhat technical
   - Interactive
+  - Coding
+  - Book
 - title: The Algorithmic Foundations of Differential Privacy
   author: Cynthia Dwork, Aaron Roth
   link: https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf
@@ -135,6 +140,7 @@ The Computer Science of DP:
     privacy, including theoretical foundations, fundamental techniques, and applications.
   badges:
   - Somewhat technical
+  - Book
 - title: The Complexity of Differential Privacy
   author: Salil Vadhan
   link: https://link.springer.com/chapter/10.1007/978-3-319-57048-8_7
@@ -142,6 +148,7 @@ The Computer Science of DP:
     research on differential privacy.
   badges:
   - Technical
+  - Book
 
 Course Notes:
 - title: CS 860 - Algorithms for Private Data Analysis
