@@ -3,18 +3,30 @@ Why Differential Privacy?:
   author: Simson L. Garfinkel
   description: '"A robust yet accessible introduction to the idea, history, and key
     applications of differential privacy -- the gold standard of algorithmic privacy
-    protection." Free pdf available from MIT Press.'
+    protection." Free PDF available from MIT Press.'
   badges:
   - Non-technical
+  - Book
   link: https://direct.mit.edu/books/book/5935/Differential-Privacy
-- title: Designing Access with Differential Privacy
-  author: Alexandra Wood, Micah Altman, Kobbi Nissim, Salil Vadhan
-  link: https://admindatahandbook.mit.edu/book/v1.0/diffpriv.html
-  description: 'One chapter focusing on DP from a longer "reference for researchers
-    seeking to use administrative data and for data providers looking to make their
-    data accessible for research.'
+- title: Why You Should Never Use Conventional Rounding for Protecting Privacy
+  author: Georgetown University Massive Data Institute
+  link: https://georgetown.app.box.com/s/v9rmnqng919ez85pdghmz79q32uuwdzf
+  description: 'Subtitle: "Random Noise Addition is Better than Deterministic Rounding".
+    This short PDF works through a concrete example with hypothetical student data
+    to explain why differential privacy offers both better privacy protection,
+    and more accurate statistics, than deterministic rounding.'
   badges:
   - Non-technical
+  - Short!
+- title: Fake Data vs. Synthetic Data
+  author: Georgetown University Massive Data Institute
+  link: https://georgetown.app.box.com/s/7awfwvt3jclkjp6vqdkjfe2ioxxlpo76
+  description: 'A short 2-page PDF that explains why synthetic data is not "fake": 
+    Bottom line: "Always choose synthetic data when seeking
+    analytical insights but keep privacy front of mind."'
+  badges:
+  - Non-technical
+  - Short!
 - title: A friendly, non-technical introduction to differential privacy
   author: Damien Desfontaines
   description: 'A friendly blog post series about differential privacy! It provides
@@ -27,6 +39,37 @@ Why Differential Privacy?:
   - Blog
   link: https://desfontain.es/privacy/friendly-intro-to-differential-privacy.html
 
+Deploying Differential Privacy:
+- title: 'Piloting Synthetic Data in Your Organization: A How-To Guide'
+  author: Georgetown University Massive Data Institute
+  link: https://georgetown.app.box.com/s/zmq1b61sybzm8yd4zct9qjzxqtitql84
+  description: '"This guide provides organizations with step-by-step instructions on how to
+    pilot synthetic data in their work. It includes guidance on:
+    Establishing a partnership, including critical questions for participating parties before embarking on a pilot;
+    Scoping out the pilot, including key parameters to define the pilot’s goals, deliverables and timeline;
+    Outlining the specifics of the pilot, including data sources needed to generate the synthetic data, along with operational considerations such as data sharing agreements and staff capacity;
+    Communicating externally about the pilot, including a sample public-facing explainer;
+    Identifying IT and legal requirements; and
+    A checklist to ensure all bases are covered before launching the pilot."'
+  badges:
+  - Non-technical
+- title: Designing Access with Differential Privacy
+  author: Alexandra Wood, Micah Altman, Kobbi Nissim, Salil Vadhan
+  link: https://admindatahandbook.mit.edu/book/v1.0/diffpriv.html
+  description: 'One chapter focusing on DP from a longer "reference for researchers
+    seeking to use administrative data and for data providers looking to make their
+    data accessible for research.'
+  badges:
+  - Non-technical
+  - Book
+- title: Differential Privacy Deployments Registry
+  author: Group
+  link: https://registry.opendp.org/deployments-registry/
+  description: 'This resource aims to support practitioners deploying differential privacy in practice.
+    It endeavors to leave the reader with a clearer intuition, responsible guidance, and case studies of privacy budgets used by organizations today.'
+  badges:
+  - Somewhat Technical
+
 Interactive Visualizations:
 - title: 'Exploring Differential Privacy: Laplace vs Gaussian'
   author: Liudas Panavas
@@ -35,6 +78,7 @@ Interactive Visualizations:
     mechanisms.
   badges:
   - Somewhat Technical
+  - Interactive
 - title: Introduction to differential privacy with OpenDP and DP Wizard
   author: Chuck McCallum
   link: https://opendp.github.io/dp-wizard
@@ -42,6 +86,7 @@ Interactive Visualizations:
     to DP, by way of DP Wizard.
   badges:
   - Non-technical
+  - Interactive
 
 Start Using DP:
 - title: OpenDP Library tutorial
@@ -74,8 +119,20 @@ Next Steps Using DP:
   - Technical
   - Somewhat Technical
   - Coding
+  - Book
 
 The Computer Science of DP:
+- title: Programming Differential Privacy
+  author: Joseph P. Near and Chiké Abuah
+  link: https://programming-dp.com/
+  description: '"Programming Differential Privacy uses examples and Python code to explain the ideas behind differential privacy!
+    The book is suitable for undergraduate students in computer science, and no theory background is expected.
+    Programming Differential Privacy is executable! Each chapter is actually generated from Python code."'
+  badges:
+  - Somewhat technical
+  - Interactive
+  - Coding
+  - Book
 - title: The Algorithmic Foundations of Differential Privacy
   author: Cynthia Dwork, Aaron Roth
   link: https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf
@@ -83,6 +140,7 @@ The Computer Science of DP:
     privacy, including theoretical foundations, fundamental techniques, and applications.
   badges:
   - Somewhat technical
+  - Book
 - title: The Complexity of Differential Privacy
   author: Salil Vadhan
   link: https://link.springer.com/chapter/10.1007/978-3-319-57048-8_7
@@ -90,6 +148,7 @@ The Computer Science of DP:
     research on differential privacy.
   badges:
   - Technical
+  - Book
 
 Course Notes:
 - title: CS 860 - Algorithms for Private Data Analysis
@@ -161,7 +220,7 @@ Blogs to Follow:
   author: Various
   description: 'This series is designed to help business process owners and privacy
     program personnel understand basic concepts about differential privacy and applicable
-    use cases and to help privacy engineers and IT professionals implement the tools. No posts since 2022'
+    use cases and to help privacy engineers and IT professionals implement the tools. No posts since 2022.'
   badges:
   - Somewhat Technical
   - Blog Posts
