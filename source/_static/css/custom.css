@@ -22,7 +22,19 @@ ul.simple > li {
   font-size: small;
   padding: 0 0.5em;
   margin: 0 1em 0 0;
-  border:  1px solid black;
+  border: 1px solid var(--pst-color-border);
   display: block;
   border-radius: 0.5em
+}
+
+/* Divider between top-level topics. */
+section > section > h2 {
+  border-top: 2px solid var(--pst-color-border);
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+}
+
+/* Smaller resource titles, to distinguish them from topic headings. */
+section > section > h3 {
+  font-size: 1.4rem;
 }
