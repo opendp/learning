@@ -35,6 +35,10 @@ html_css_files = ["css/custom.css"]
 html_theme_options = {
     "github_url": "https://github.com/opendp/learning",
     "announcement": "https://raw.githubusercontent.com/opendp/opendp/refs/heads/main/docs/source/announcement.html",
+    "external_links": [
+        {"name": "OpenDP Project", "url": "https://opendp.org/"},
+        {"name": "OpenDP Library", "url": "https://docs.opendp.org/"},
+    ],
 }
 html_show_sourcelink = False
 
