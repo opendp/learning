@@ -1,0 +1,40 @@
+/* Invert the OpenDP logo in dark mode. */
+.logo__image.only-dark {
+    filter: invert();
+}
+
+/* Light background color, to distinguish from main docs page. */
+header.bd-header, footer.bd-footer {
+    background-color: #FFF8E8 !important;
+}
+html[data-theme="dark"] header.bd-header, html[data-theme="dark"] footer.bd-footer {
+    background-color: #222 !important;
+}
+
+/* Topic tags a horizontal row of boxes. */
+ul.simple {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+}
+ul.simple > li {
+  margin: 0.5em;
+  font-size: small;
+  padding: 0 0.5em;
+  margin: 0 1em 0 0;
+  border: 1px solid var(--pst-color-border);
+  display: block;
+  border-radius: 0.5em
+}
+
+/* Divider between top-level topics. */
+section > section > h2 {
+  border-top: 2px solid var(--pst-color-border);
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+}
+
+/* Smaller resource titles, to distinguish them from topic headings. */
+section > section > h3 {
+  font-size: 1.4rem;
+}
