@@ -7,14 +7,25 @@ Why Differential Privacy?:
   badges:
   - Non-technical
   link: https://direct.mit.edu/books/book/5935/Differential-Privacy
-- title: Designing Access with Differential Privacy
-  author: Alexandra Wood, Micah Altman, Kobbi Nissim, Salil Vadhan
-  link: https://admindatahandbook.mit.edu/book/v1.0/diffpriv.html
-  description: 'One chapter focusing on DP from a longer "reference for researchers
-    seeking to use administrative data and for data providers looking to make their
-    data accessible for research.'
+- title: Why You Should Never Use Conventional Rounding for Protecting Privacy
+  author: Georgetown University Massive Data Institute
+  link: https://georgetown.app.box.com/s/v9rmnqng919ez85pdghmz79q32uuwdzf
+  description: 'Subtitle: "Random Noise Addition is Better than Deterministic Rounding".
+    This short PDF works through a concrete example with hypothetical student data
+    to explain why differential privacy offers both better privacy protection,
+    and more accurate statistics, than deterministic rounding.'
   badges:
   - Non-technical
+  - Short!
+- title: Fake Data vs. Synthetic Data
+  author: Georgetown University Massive Data Institute
+  link: https://georgetown.app.box.com/s/7awfwvt3jclkjp6vqdkjfe2ioxxlpo76
+  description: 'A short 2-page PDF that explains why synthetic data is not "fake": 
+    Bottom line: "Always choose synthetic data when seeking
+    analytical insights but keep privacy front of mind."'
+  badges:
+  - Non-technical
+  - Short!
 - title: A friendly, non-technical introduction to differential privacy
   author: Damien Desfontaines
   description: 'A friendly blog post series about differential privacy! It provides
@@ -26,6 +37,29 @@ Why Differential Privacy?:
   - Non-technical
   - Blog
   link: https://desfontain.es/privacy/friendly-intro-to-differential-privacy.html
+
+Deploying Differential Privacy:
+- title: 'Piloting Synthetic Data in Your Organization: A How-To Guide'
+  author: Georgetown University Massive Data Institute
+  link: https://georgetown.app.box.com/s/zmq1b61sybzm8yd4zct9qjzxqtitql84
+  description: '"This guide provides organizations with step-by-step instructions on how to
+    pilot synthetic data in their work. It includes guidance on:
+    Establishing a partnership, including critical questions for participating parties before embarking on a pilot;
+    Scoping out the pilot, including key parameters to define the pilot’s goals, deliverables and timeline;
+    Outlining the specifics of the pilot, including data sources needed to generate the synthetic data, along with operational considerations such as data sharing agreements and staff capacity;
+    Communicating externally about the pilot, including a sample public-facing explainer;
+    Identifying IT and legal requirements; and
+    A checklist to ensure all bases are covered before launching the pilot."'
+  badges:
+  - Non-technical
+- title: Designing Access with Differential Privacy
+  author: Alexandra Wood, Micah Altman, Kobbi Nissim, Salil Vadhan
+  link: https://admindatahandbook.mit.edu/book/v1.0/diffpriv.html
+  description: 'One chapter focusing on DP from a longer "reference for researchers
+    seeking to use administrative data and for data providers looking to make their
+    data accessible for research.'
+  badges:
+  - Non-technical
 
 Interactive Visualizations:
 - title: 'Exploring Differential Privacy: Laplace vs Gaussian'
