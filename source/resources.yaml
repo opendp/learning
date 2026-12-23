@@ -60,6 +60,13 @@ Deploying Differential Privacy:
     data accessible for research.'
   badges:
   - Non-technical
+- title: Differential Privacy Deployments Registry
+  author: Group
+  link: https://registry.opendp.org/deployments-registry/
+  description: 'This resource aims to support practitioners deploying differential privacy in practice.
+    It endeavors to leave the reader with a clearer intuition, responsible guidance, and case studies of privacy budgets used by organizations today.'
+  badges:
+  - Somewhat Technical
 
 Interactive Visualizations:
 - title: 'Exploring Differential Privacy: Laplace vs Gaussian'
@@ -69,6 +76,7 @@ Interactive Visualizations:
     mechanisms.
   badges:
   - Somewhat Technical
+  - Interactive
 - title: Introduction to differential privacy with OpenDP and DP Wizard
   author: Chuck McCallum
   link: https://opendp.github.io/dp-wizard
@@ -76,6 +84,7 @@ Interactive Visualizations:
     to DP, by way of DP Wizard.
   badges:
   - Non-technical
+  - Interactive
 
 Start Using DP:
 - title: OpenDP Library tutorial
@@ -110,6 +119,15 @@ Next Steps Using DP:
   - Coding
 
 The Computer Science of DP:
+- title: Programming Differential Privacy
+  author: Joseph P. Near and Chiké Abuah
+  link: https://programming-dp.com/
+  description: '"Programming Differential Privacy uses examples and Python code to explain the ideas behind differential privacy!
+    The book is suitable for undergraduate students in computer science, and no theory background is expected.
+    Programming Differential Privacy is executable! Each chapter is actually generated from Python code."'
+  badges:
+  - Somewhat technical
+  - Interactive
 - title: The Algorithmic Foundations of Differential Privacy
   author: Cynthia Dwork, Aaron Roth
   link: https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf
