@@ -15,14 +15,26 @@ Why Differential Privacy?:
     data accessible for research.'
   badges:
   - Non-technical
+- title: A friendly, non-technical introduction to differential privacy
+  author: Damien Desfontaines
+  description: 'A friendly blog post series about differential privacy! It provides
+    simple explanations for the core concepts behind differential privacy. It is meant
+    for a wide, non-technical audience: it doesn''t assume any prior knowledge, uses
+    as little math as possible, and illustrates everything with simple examples and
+    diagrams.'
+  badges:
+  - Non-technical
+  - Blog
+  link: https://desfontain.es/privacy/friendly-intro-to-differential-privacy.html
 
-Interactive Tools:
+Interactive Visualizations:
 - title: 'Exploring Differential Privacy: Laplace vs Gaussian'
   author: Liudas Panavas
   link: https://lpanavas.github.io/mechanism-comparison/
   description: A visualization of the utility tradeoffs between the Laplace and Gaussian
     mechanisms.
-  badges: []
+  badges:
+  - Somewhat Technical
 - title: Introduction to differential privacy with OpenDP and DP Wizard
   author: Chuck McCallum
   link: https://opendp.github.io/dp-wizard
@@ -37,14 +49,16 @@ Start Using DP:
   link: https://docs.opendp.org/en/stable/getting-started/index.html
   description: An overview of the OpenDP Library's Python APIs.
   badges:
-  - Coders
+  - Somewhat Technical
+  - Coding
 - title: Tumult Analytics tutorial
   author: Tumult Labs
   link: https://docs.tmlt.dev/analytics/latest/tutorials/index.html
   description: A tutorial series from Tumult Analytics, intended to get started generating
     differentially private data without any prior experience with DP.
   badges:
-  - Coders
+  - Somewhat Technical
+  - Coding
 
 Next Steps Using DP:
 - title: Hands-On Differential Privacy
@@ -57,9 +71,11 @@ Next Steps Using DP:
     assess the utility/privacy trade-offs, and learn how to integrate differential
     privacy into workflows.
   badges:
-  - Coders
+  - Technical
+  - Somewhat Technical
+  - Coding
 
-Computer Science:
+The Computer Science of DP:
 - title: The Algorithmic Foundations of Differential Privacy
   author: Cynthia Dwork, Aaron Roth
   link: https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf
@@ -118,31 +134,36 @@ Course Notes:
   link: https://opendp.github.io/cs208/
 
 Blogs to Follow:
-- title: A friendly, non-technical introduction to differential privacy
+- title: On privacy, research, and privacy research
   author: Damien Desfontaines
-  description: 'A friendly blog post series about differential privacy! It provides
-    simple explanations for the core concepts behind differential privacy. It is meant
-    for a wide, non-technical audience: it doesn''t assume any prior knowledge, uses
-    as little math as possible, and illustrates everything with simple examples and
-    diagrams.'
+  description: 'A subset of these posts is linked above as an introduction to DP,
+    but the blog itself is updated frequently and covers topics ranging from policy
+    to the details of DP implementations.'
   badges:
+  - Technical
   - Somewhat Technical
+  - Coding
+  - Policy
   - Blog Posts
-  link: https://desfontain.es/privacy/friendly-intro-to-differential-privacy.html
+  - Active
+  link: https://desfontain.es/blog/index.html
 - title: DifferentialPrivacy.org
   author: Various
   description: A blog with many DP resources, aimed at a variety of audiences.
   badges:
   - Technical
   - Somewhat Technical
+  - Policy
   - Blog Posts
+  - Active
   link: https://differentialprivacy.org/
 - title: NIST Differential Privacy Blog Series
   author: Various
   description: 'This series is designed to help business process owners and privacy
     program personnel understand basic concepts about differential privacy and applicable
-    use cases and to help privacy engineers and IT professionals implement the tools. '
+    use cases and to help privacy engineers and IT professionals implement the tools. No posts since 2022'
   badges:
   - Somewhat Technical
   - Blog Posts
+  - Inactive
   link: https://www.nist.gov/itl/applied-cybersecurity/privacy-engineering/collaboration-space/blog-series/differential-privacy
